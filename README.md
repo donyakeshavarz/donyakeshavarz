@@ -9,20 +9,21 @@ Web Development & Automation
 ## About Me
 
 I am an SEO specialist and software engineering student
-with professional experience in website management,
-digital strategy, and technology-driven business operations.
+with professional experience in SEO strategy, website
+management, digital operations, and technology-driven
+business processes.
 
-My work focuses on search performance, digital systems,
-web development, and process automation, combining
-strategic thinking with technical implementation.
+My work combines search optimization, analytical thinking,
+technical implementation, and digital strategy to improve
+website performance and develop efficient digital systems.
 
-I am particularly interested in building efficient digital
-systems, solving complex problems, and transforming
-research into practical, measurable solutions.
+My professional interests include search engine behavior,
+software architecture, technology management, web
+development, and intelligent automation.
 
 ## Core Expertise
 
-### Search Engine Optimization (SEO)
+### Search Engine Optimization
 
 - SEO Strategy & Planning
 - Technical SEO
@@ -30,8 +31,17 @@ research into practical, measurable solutions.
 - Content SEO
 - Keyword & Competitor Research
 - Search Performance Analysis
+- SEO Monitoring & Reporting
+- AI Applications in SEO
 - Answer Engine Optimization (AEO)
 - Generative Engine Optimization (GEO)
+
+### Technology Management
+
+- Digital Strategy
+- Project Management
+- Digital Operations
+- Process Optimization
 
 ### Software Engineering
 
@@ -39,13 +49,6 @@ research into practical, measurable solutions.
 - System Analysis & Design
 - Software Architecture
 - Engineering Documentation
-
-### Technology Management
-
-- Digital Strategy
-- Project Management
-- Technology-Driven Business Operations
-- Process Optimization
 
 ### Web Development
 
@@ -63,11 +66,41 @@ research into practical, measurable solutions.
 
 ---
 
+## Professional Certifications
+
+### SEO Bootcamp — Rahnema College
+
+**Issued:** May 2026
+
+**Training:** 80 hours of in-person classes and more
+than 100 hours of study and practical exercises.
+
+Course curriculum:
+
+- Fundamentals of SEO
+- Keyword Research
+- On-Page SEO
+- Technical SEO
+- Off-Page SEO
+- Monitoring and Reporting in SEO
+- Working with AI in SEO
+
+[View Certificate](https://rahnemacollege.com/certificate/rc-nLn2NfU7705mas6k13CG)
+
+<details>
+<summary>View Certificate Image</summary>
+
+![SEO Bootcamp Certificate — Rahnema College](./seo-bootcamp-rahnema-college.webp)
+
+</details>
+
+---
+
 ## Projects & Research
 
-My portfolio brings together practical projects,
-independent research, professional case studies,
-and engineering documentation across the following areas:
+My portfolio documents practical projects, independent
+research, professional case studies, and engineering
+documentation across the following areas:
 
 - SEO Research & Case Studies
 - Software Engineering Projects
